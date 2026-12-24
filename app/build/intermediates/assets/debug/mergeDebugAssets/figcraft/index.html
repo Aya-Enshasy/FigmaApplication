@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>UCAS Figma</title>
+  
+<link rel="stylesheet" href="studio.css?v=6">
+<script defer src="startup.js?v=6"></script>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; overscroll-behavior: none; background: #f5f5f5; }
+    #figcraft_canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+    #figcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: #6b6b6b; font: 14px system-ui, sans-serif; pointer-events: none; }
+    /* Shown once the page stopped on an internal error (web.rs: show_stopped). */
+    #figcraft_stopped { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; box-sizing: border-box;
+      padding: 16px; text-align: center; color: #1e1e1e; background: rgba(245, 245, 245, 0.92); font: 14px/1.5 system-ui, sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      html, body { background: #2c2c2c; }
+      #figcraft_loading { color: #b8b8b8; }
+      #figcraft_stopped { color: #f0f0f0; background: rgba(44, 44, 44, 0.92); }
+    }
+  </style>
+</head>
+<body>
+  <canvas data-control="true" id="figcraft_canvas"></canvas>
+  <div id="figcraft_loading">Loading FigCraft&hellip;</div>
+<section id="splash">
+<svg viewBox="0 0 88 104" width="78" height="92" aria-hidden="true">
+<path fill="#ff674c" d="M8 20a16 16 0 0 1 16-16h17v32H24A16 16 0 0 1 8 20"/>
+<path fill="#ff93aa" d="M47 4h17a16 16 0 0 1 0 32H47Z"/>
+<path fill="#8765ff" d="M8 58a16 16 0 0 1 16-16h17v32H24A16 16 0 0 1 8 58"/>
+<circle cx="63" cy="58" r="16" fill="#26b8fa"/>
+<path fill="#19dbad" d="M8 80h33v4a16.5 16.5 0 0 1-33 0Z"/>
+</svg>
+<strong>UCAS <b>Figma</b></strong><div id="progress"></div>
+<div dir="ltr" id="status">Opening your workspace…</div>
+<div id="recovery" hidden><button id="again">Retry</button> <button id="settings">Editor options</button></div>
+</section>
+<script defer src="studio.js?v=6"></script></body>
+</html>
+

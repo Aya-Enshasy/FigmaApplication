@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "org.ucas.pocketlab.design.app-debug-4:/drawable_icon_bg.xml.flat",
+        "source": "org.ucas.pocketlab.design.app-main-6:/drawable/icon_bg.xml"
+    },
+    {
+        "merged": "org.ucas.pocketlab.design.app-debug-4:/drawable_icon_fg.xml.flat",
+        "source": "org.ucas.pocketlab.design.app-main-6:/drawable/icon_fg.xml"
+    },
+    {
+        "merged": "org.ucas.pocketlab.design.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "org.ucas.pocketlab.design.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

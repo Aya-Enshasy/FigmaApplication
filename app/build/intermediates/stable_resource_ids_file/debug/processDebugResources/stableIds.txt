@@ -1,0 +1,3 @@
+org.ucas.pocketlab.design.studio:drawable/icon_fg = 0x7f010001
+org.ucas.pocketlab.design.studio:mipmap/ic_launcher = 0x7f020000
+org.ucas.pocketlab.design.studio:drawable/icon_bg = 0x7f010000

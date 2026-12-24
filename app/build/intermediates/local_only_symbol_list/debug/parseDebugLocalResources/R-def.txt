@@ -1,0 +1,5 @@
+R_DEF: Internal format may change without notice
+local
+drawable icon_bg
+drawable icon_fg
+mipmap ic_launcher

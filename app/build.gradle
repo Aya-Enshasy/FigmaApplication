@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'org.ucas.pocketlab.design'
+ compileSdk 35
+ defaultConfig { applicationId 'org.ucas.pocketlab.design.studio'; minSdk 26; targetSdk 34; versionCode 6; versionName '0.6-beta' }
+}

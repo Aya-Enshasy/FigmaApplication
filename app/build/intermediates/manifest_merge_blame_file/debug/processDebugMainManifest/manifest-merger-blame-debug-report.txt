@@ -1,0 +1,56 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.ucas.pocketlab.design.studio"
+4    android:versionCode="6"
+5    android:versionName="0.6-beta" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:1-62
+11-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:18-60
+12
+13    <application
+13-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:62-4:15
+14        android:allowBackup="false"
+14-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:304-331
+15        android:debuggable="true"
+16        android:extractNativeLibs="false"
+17        android:hardwareAccelerated="true"
+17-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:269-303
+18        android:icon="@mipmap/ic_launcher"
+18-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:102-136
+19        android:label="UCAS Figma"
+19-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:75-101
+20        android:roundIcon="@mipmap/ic_launcher"
+20-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:137-176
+21        android:supportsRtl="false"
+21-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:177-204
+22        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+22-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:2:205-268
+23        <activity
+23-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:1-346
+24            android:name="org.ucas.pocketlab.design.MainActivity"
+24-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:11-64
+25            android:configChanges="orientation|screenSize|keyboardHidden"
+25-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:89-150
+26            android:exported="true"
+26-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:65-88
+27            android:windowSoftInputMode="adjustResize" >
+27-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:151-193
+28            <intent-filter>
+28-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:194-335
+29                <action android:name="android.intent.action.MAIN" />
+29-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:209-260
+29-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:217-258
+30
+31                <category android:name="android.intent.category.LAUNCHER" />
+31-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:260-319
+31-->C:\Users\Win10-Pro\Desktop\PocketLabDesign-v2\app\src\main\AndroidManifest.xml:3:270-317
+32            </intent-filter>
+33        </activity>
+34    </application>
+35
+36</manifest>
